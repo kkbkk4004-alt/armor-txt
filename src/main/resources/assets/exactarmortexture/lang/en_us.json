@@ -1,0 +1,6 @@
+{
+  "key.exactarmortexture.toggle": "Toggle exact armor texture",
+  "category.exactarmortexture": "Exact Armor Texture",
+  "message.exactarmortexture.on": "Exact armor texture: ON (pack texture only)",
+  "message.exactarmortexture.off": "Exact armor texture: OFF (vanilla overlays)"
+}

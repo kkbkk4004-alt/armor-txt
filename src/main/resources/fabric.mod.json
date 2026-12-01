@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "exactarmortexture",
+  "version": "${version}",
+  "name": "Exact Armor Texture",
+  "description": "Renders worn armor with exactly the texture from your resource pack: no trim overlay, no enchantment glint, no dye tint. Toggle with a key (default J).",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.exactarmortexture.ExactArmorTextureClient"]
+  },
+  "mixins": ["exactarmortexture.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
